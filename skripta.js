@@ -14,6 +14,15 @@ Okenca()
 
 
 function Odpri(i) {
+    //const danes = new Date().getDate();
+    //if (i == danes) {
+    //    let popup = document.getElementById("pop" + i);
+    //    popup.showModal()
+    //}
+    //else {
+    //    let popup = document.getElementById("pop" + 404);
+    //    popup.showModal()
+    //}
     let popup = document.getElementById("pop" + i);
     popup.showModal()
 }
