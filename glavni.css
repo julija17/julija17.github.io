@@ -57,13 +57,24 @@ dialog {
     border-radius: 10px;
     background-color: #EEDFC7;
     max-width: 90%;
+    max-height: 95vh;
     padding: 30px;
+    margin: auto;
+    overflow-y: scroll;
+}
+button {
+    margin-top: 20px;
 }
 h2 {
-    font-size: 16pt;
+    font-size: 32pt;
+}
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20pt;
 }
 dialog p {
-    max-width: 500px;
+    max-width: 700px;
+    margin: 10px auto;
 }
 .quote, .prevod {
     font-family: "Agrave Pro", cursive;
@@ -72,10 +83,6 @@ dialog p {
     font-style: normal;
     font-size: 16pt;
 }
-.quote strong {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 12pt;
-}
 dialog button {
     color: white;
     background-color: #2D0000;
@@ -83,13 +90,47 @@ dialog button {
     border-color: white;
     padding: 4px 6px;
 }
-dialog span {
+.line {
     display: block;
     margin: 16pt auto;
     width: 80%;
     height: 1pt;
     background-color: black;
 }
+
+/* ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo */
+
+.origami {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    margin: 30px auto;
+}
+.origami img {
+    width: 300px;
+}
+.origami p {
+    text-align: center;
+    color: black;
+}
+
+.izziv_container {
+    display: flex;
+    margin: auto;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px auto;
+}
+.izziv_container img {
+    width: 500px;
+    max-width: 80%;
+}
+ul {
+    text-align: left;
+}
+
 
 /* ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo */
 

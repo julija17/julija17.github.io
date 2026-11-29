@@ -2,7 +2,7 @@ barve = ["#2D0000", "#757D6F", "#6D0808", "#2D0000", "#EEDFC7", "#6D0808", "#757
 function Okenca() {
     for (let i = 1; i < 25; i++) {
         let kvadrat = document.getElementById("ok" + i);
-        kvadrat.style.width = ((i%4)+1)*4 + 2 + "%";
+        kvadrat.style.width = ((i%4)+1)*4.2 + 2 + "%";
         kvadrat.style.backgroundColor = barve[i%7];
 
         if (i%7 == 4) {
@@ -15,7 +15,7 @@ Okenca()
 
 function Odpri(i) {
     //const danes = new Date().getDate();
-    //if (i == danes) {
+    //if (i <= danes) {
     //    let popup = document.getElementById("pop" + i);
     //    popup.showModal()
     //}
