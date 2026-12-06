@@ -137,6 +137,14 @@ ul {
     margin-top: 30px;
 }
 
+.pajki img {
+    width: 100px;
+}
+.flowchart img {
+    width: 110%;
+    max-width: 110%;
+}
+
 
 /* ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo */
 
@@ -156,6 +164,9 @@ ul {
 @media (max-width: 900px) {
     body {
         font-size: 10px;
+    }
+    .strip img {
+        max-width: 105%;
     }
 }
 @media (max-width: 700px) {
