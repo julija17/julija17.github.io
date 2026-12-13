@@ -144,6 +144,9 @@ ul {
     width: 110%;
     max-width: 110%;
 }
+.kocke img {
+    max-width: 250px;
+}
 
 
 /* ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo */
