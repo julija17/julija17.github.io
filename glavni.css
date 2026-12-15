@@ -148,6 +148,18 @@ ul {
     max-width: 250px;
 }
 
+#pop16 ul {
+    list-style-type: none;
+}
+.navodilo img {
+    max-height: 500px;
+    width: auto;
+}
+.navodilo p {
+    text-align: right;
+    max-width: 400px;
+}
+
 
 /* ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo */
 

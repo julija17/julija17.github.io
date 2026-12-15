@@ -39,3 +39,10 @@ function Prevedi(i) {
     let prevod = document.getElementById("prevod" + i);
     prevod.style.display = "block";
 }
+
+function Resitev(i) {
+    if (i == 1) {
+        let res = document.getElementById("oghamRes");
+    res.style.display = "block";
+    }
+}
